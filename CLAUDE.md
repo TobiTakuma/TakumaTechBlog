@@ -136,6 +136,17 @@ flowchart LR
 
 ---
 
+## 拓真2号（references）への記録
+
+本人が「拓真2号に変更内容を記録して」と言った時に書く。それまではreferences側に書かない（グローバル指示の「その場で」より優先）。
+
+1. 先に `/Users/takumatoiyama/Documents/references/AGENTS.md` を読み、そのルールに従う
+2. 前回の記録以降の変更を、会話・このファイルの変更ログ・`git log`と`git diff`で確認する
+3. `/Users/takumatoiyama/Documents/references/create/projects/takuma_tech_blog.md` の「メモ・作業ログ」と「コマンド集」に追記し、冒頭の状態も現在に合わせる
+4. `/Users/takumatoiyama/Documents/references/life/journal/YYYY-MM-DD.md` と `/Users/takumatoiyama/Documents/references/system/logs/change_log.md` に追記する
+
+---
+
 # Q&A
 
 ## 2026/05/22 - 開発サーバーの起動方法
@@ -221,6 +232,11 @@ flowchart LR
 ---
 
 # 変更ログ
+
+## 2026/12/21 23:29 — references への記録ルールを追加
+「拓真2号に変更内容を記録して」と言われた時に、references側のルールに合わせて記録するよう求められた。
+
+- `CLAUDE.md`: 「拓真2号（references）への記録」の節を追加
 
 ## 2026/06/01 — Go_CSV_Read_Error 英語版の校正（日本語と意味を一致）
 スペルミス・ニュアンス差のチェックを依頼。文法のみのミス（意味は通じる）は指示によりそのまま。
